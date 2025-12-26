@@ -1,0 +1,209 @@
+2024-07-03 09:12:40,815 - INFO - ====== WebDriver manager ======
+2024-07-03 09:12:43,723 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 09:12:43,785 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 09:12:43,834 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 09:12:49,761 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:12:56,737 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 09:12:57,344 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:13:07,919 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:13:13,115 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 09:13:13,759 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:13:23,874 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:13:29,091 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 09:13:30,106 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:13:30,133 - INFO - Campo de búsqueda encontrado.
+2024-07-03 09:13:30,330 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 09:13:30,375 - INFO - Escribió 'Julio 2024' en el campo de búsqueda.
+2024-07-03 09:13:30,421 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 09:13:38,470 - INFO - Otro campo encontrado.
+2024-07-03 09:13:49,741 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 09:14:08,213 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-03 09:14:12,451 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 09:14:17,462 - WARNING - No se pudo descargar el archivo (intento 1).
+2024-07-03 09:14:17,523 - ERROR - Ocurrió un error en el intento 2: Message: element not interactable
+  (Session info: chrome=126.0.6478.127)
+Stacktrace:
+	GetHandleVerifier [0x00E2C1C3+27395]
+	(No symbol) [0x00DC3DC4]
+	(No symbol) [0x00CC19FD]
+	(No symbol) [0x00D03C44]
+	(No symbol) [0x00CF918F]
+	(No symbol) [0x00D2399C]
+	(No symbol) [0x00CF8C15]
+	(No symbol) [0x00D23C34]
+	(No symbol) [0x00D3CB24]
+	(No symbol) [0x00D23736]
+	(No symbol) [0x00CF7541]
+	(No symbol) [0x00CF80BD]
+	GetHandleVerifier [0x010E3A93+2876371]
+	GetHandleVerifier [0x01137F5D+3221661]
+	GetHandleVerifier [0x00EAD634+556916]
+	GetHandleVerifier [0x00EB474C+585868]
+	(No symbol) [0x00DCCE04]
+	(No symbol) [0x00DC9818]
+	(No symbol) [0x00DC99B7]
+	(No symbol) [0x00DBBF0E]
+	BaseThreadInitThunk [0x76F1FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x77C380CE+286]
+	RtlGetAppContainerNamedObjectPath [0x77C3809E+238]
+
+2024-07-03 09:14:18,301 - INFO - Mensaje enviado a Telegram.
+2024-07-03 09:14:18,303 - WARNING - No se pudo descargar el archivo después de varios intentos.
+2024-07-03 09:14:18,999 - INFO - Mensaje enviado a Telegram.
+2024-07-03 09:20:59,789 - INFO - ====== WebDriver manager ======
+2024-07-03 09:21:02,565 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 09:21:02,623 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 09:21:02,671 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 09:21:07,904 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:21:16,521 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 09:21:17,129 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:21:27,239 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:21:32,432 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 09:21:33,118 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:21:43,355 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 09:21:48,570 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 09:21:49,522 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 09:21:49,548 - INFO - Campo de búsqueda encontrado.
+2024-07-03 09:21:49,733 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 09:21:49,867 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 09:21:49,906 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 09:21:57,959 - INFO - Otro campo encontrado.
+2024-07-03 09:22:09,210 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 09:22:27,700 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-03 09:22:31,934 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 09:22:36,941 - WARNING - No se pudo descargar el archivo (intento 1).
+2024-07-03 09:22:37,000 - ERROR - Ocurrió un error en el intento 2: Message: element not interactable
+  (Session info: chrome=126.0.6478.127)
+Stacktrace:
+	GetHandleVerifier [0x00E2C1C3+27395]
+	(No symbol) [0x00DC3DC4]
+	(No symbol) [0x00CC19FD]
+	(No symbol) [0x00D03C44]
+	(No symbol) [0x00CF918F]
+	(No symbol) [0x00D2399C]
+	(No symbol) [0x00CF8C15]
+	(No symbol) [0x00D23C34]
+	(No symbol) [0x00D3CB24]
+	(No symbol) [0x00D23736]
+	(No symbol) [0x00CF7541]
+	(No symbol) [0x00CF80BD]
+	GetHandleVerifier [0x010E3A93+2876371]
+	GetHandleVerifier [0x01137F5D+3221661]
+	GetHandleVerifier [0x00EAD634+556916]
+	GetHandleVerifier [0x00EB474C+585868]
+	(No symbol) [0x00DCCE04]
+	(No symbol) [0x00DC9818]
+	(No symbol) [0x00DC99B7]
+	(No symbol) [0x00DBBF0E]
+	BaseThreadInitThunk [0x76F1FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x77C380CE+286]
+	RtlGetAppContainerNamedObjectPath [0x77C3809E+238]
+
+2024-07-03 09:22:37,722 - INFO - Mensaje enviado a Telegram.
+2024-07-03 09:22:37,724 - WARNING - No se pudo descargar el archivo después de varios intentos.
+2024-07-03 09:22:38,399 - INFO - Mensaje enviado a Telegram.
+2024-07-03 10:31:02,729 - INFO - ====== WebDriver manager ======
+2024-07-03 10:31:05,857 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:31:06,006 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:31:06,055 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:31:11,295 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:31:20,389 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 10:31:20,977 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:31:31,083 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:31:36,329 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 10:31:36,993 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:31:47,137 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:31:52,357 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 10:31:53,320 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:31:53,347 - INFO - Campo de búsqueda encontrado.
+2024-07-03 10:31:53,519 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 10:31:53,593 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 10:31:53,638 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 10:32:01,678 - INFO - Otro campo encontrado.
+2024-07-03 10:32:12,956 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 10:32:31,416 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-03 10:32:35,638 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 10:32:41,446 - INFO - Mensaje enviado a Telegram.
+2024-07-03 10:32:41,586 - INFO - Valores únicos de la columna 'cue_ncuenta':
+2024-07-03 10:32:43,052 - INFO - Fecha de ayer: 2024-07-02
+2024-07-03 10:32:43,109 - INFO - Número de filas insertadas: 50
+2024-07-03 10:32:43,109 - INFO - Datos en la base de datos después de la inserción:
+2024-07-03 10:32:43,787 - INFO - Mensaje enviado a Telegram.
+2024-07-03 10:33:41,454 - INFO - Archivo C:\Users\codesarpa\Downloads\reportehistoricohtml.xlsx eliminado después de 1 minuto.
+2024-07-03 10:33:42,153 - INFO - Mensaje enviado a Telegram.
+2024-07-03 10:45:34,187 - INFO - ====== WebDriver manager ======
+2024-07-03 10:45:37,070 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:45:37,127 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:45:37,175 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:45:42,196 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:45:48,955 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 10:45:49,549 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:45:59,671 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:46:04,900 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 10:46:05,551 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:46:15,705 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:46:20,952 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 10:46:21,930 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:46:21,940 - INFO - Campo de búsqueda encontrado.
+2024-07-03 10:46:22,093 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 10:46:22,165 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 10:46:22,214 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 10:46:30,263 - INFO - Otro campo encontrado.
+2024-07-03 10:46:41,462 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 10:46:59,907 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-03 10:47:04,141 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 10:47:09,142 - WARNING - No se pudo descargar el archivo (intento 1).
+2024-07-03 10:47:09,146 - ERROR - Ocurrió un error en el intento 2: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=126.0.6478.127)
+Stacktrace:
+	GetHandleVerifier [0x00E2C1C3+27395]
+	(No symbol) [0x00DC3DC4]
+	(No symbol) [0x00CC1B7F]
+	(No symbol) [0x00C9E483]
+	(No symbol) [0x00D2A06F]
+	(No symbol) [0x00D3C3D6]
+	(No symbol) [0x00D23736]
+	(No symbol) [0x00CF7541]
+	(No symbol) [0x00CF80BD]
+	GetHandleVerifier [0x010E3A93+2876371]
+	GetHandleVerifier [0x01137F5D+3221661]
+	GetHandleVerifier [0x00EAD634+556916]
+	GetHandleVerifier [0x00EB474C+585868]
+	(No symbol) [0x00DCCE04]
+	(No symbol) [0x00DC9818]
+	(No symbol) [0x00DC99B7]
+	(No symbol) [0x00DBBF0E]
+	BaseThreadInitThunk [0x76F1FCC9+25]
+	RtlGetAppContainerNamedObjectPath [0x77C380CE+286]
+	RtlGetAppContainerNamedObjectPath [0x77C3809E+238]
+
+2024-07-03 19:00:01,680 - INFO - ====== WebDriver manager ======
+2024-07-03 19:00:04,760 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 19:00:04,921 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 19:00:04,967 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 19:00:12,292 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 19:00:19,596 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 19:00:20,173 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 19:00:30,311 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 19:00:35,519 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 19:00:36,163 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 19:00:46,303 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 19:00:51,542 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 19:00:52,488 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 19:00:52,507 - INFO - Campo de búsqueda encontrado.
+2024-07-03 19:00:52,772 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 19:00:52,845 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 19:00:52,890 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 19:01:00,937 - INFO - Otro campo encontrado.
+2024-07-03 19:01:12,165 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 19:01:30,633 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-03 19:01:34,855 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-03 19:01:40,661 - INFO - Mensaje enviado a Telegram.
+2024-07-03 19:01:40,824 - INFO - Valores únicos de la columna 'cue_ncuenta':
+2024-07-03 19:01:42,306 - INFO - Fecha de ayer: 2024-07-02
+2024-07-03 19:01:42,345 - INFO - Número de filas insertadas: 65
+2024-07-03 19:01:42,346 - INFO - Datos en la base de datos después de la inserción:
+2024-07-03 19:01:43,002 - INFO - Mensaje enviado a Telegram.
+2024-07-03 19:02:40,683 - INFO - Archivo C:\Users\codesarpa\Downloads\reportehistoricohtml.xlsx eliminado después de 1 minuto.
+2024-07-03 19:02:41,412 - INFO - Mensaje enviado a Telegram.

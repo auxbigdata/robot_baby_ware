@@ -1,0 +1,168 @@
+2024-07-03 10:37:17,972 - INFO - ====== WebDriver manager ======
+2024-07-03 10:37:20,754 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:37:20,811 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:37:20,860 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:37:26,267 - INFO - Registro completado.
+2024-07-03 10:37:36,277 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:37:46,323 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:37:56,805 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:39:14,427 - INFO - ====== WebDriver manager ======
+2024-07-03 10:39:17,203 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:39:17,259 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:39:17,308 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:39:20,554 - INFO - Registro completado.
+2024-07-03 10:39:30,972 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:39:38,382 - ERROR - Ocurrió un error: Message: no such window: target window already closed
+2024-07-03 10:39:38,384 - ERROR - Ocurrió un error: Message: no such window: target window already closed
+2024-07-03 10:39:57,922 - INFO - ====== WebDriver manager ======
+2024-07-03 10:40:00,723 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:40:00,780 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:40:00,829 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:40:06,123 - INFO - Registro completado.
+2024-07-03 10:40:06,265 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:40:14,487 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 10:40:15,064 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:40:25,164 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:40:25,209 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:40:30,401 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 10:40:31,061 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:40:41,140 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:40:41,189 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:40:46,425 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 10:40:47,378 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:40:47,398 - INFO - Campo de búsqueda encontrado.
+2024-07-03 10:40:47,553 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 10:40:47,628 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 10:40:47,672 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 10:40:55,751 - INFO - Otro campo encontrado.
+2024-07-03 10:40:55,800 - INFO - Se borró el contenido del campo.
+2024-07-03 10:40:55,892 - INFO - Hizo clic en el campo fecha.
+2024-07-03 10:40:56,160 - INFO - o campo encontrado.
+2024-07-03 10:40:56,224 - INFO - Se borró el contenido del campo.
+2024-07-03 10:40:56,321 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:40:56,358 - INFO - Escribió '06:00' en el campo de búsqueda.
+2024-07-03 10:40:56,400 - INFO - o campo encontrado.
+2024-07-03 10:40:56,480 - INFO - Se borró el contenido del campo.
+2024-07-03 10:40:56,571 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:40:56,613 - INFO - Escribió '12:00' en el campo de búsqueda.
+2024-07-03 10:40:56,952 - INFO - Escribió 'INTRUSION - BUR' en el campo de búsqueda.
+2024-07-03 10:41:03,203 - INFO - Hizo clic de prueba.
+2024-07-03 10:41:11,216 - ERROR - Ocurrió un error: Message: no such window: target window already closed
+2024-07-03 10:42:52,931 - INFO - ====== WebDriver manager ======
+2024-07-03 10:42:55,698 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:42:55,755 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:42:55,803 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:43:00,885 - INFO - Registro completado.
+2024-07-03 10:43:01,525 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:43:09,152 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 10:43:09,758 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:43:19,793 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:43:19,832 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:43:25,022 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 10:43:25,697 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:43:35,749 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:43:35,796 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:43:40,992 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 10:43:41,952 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:43:41,974 - INFO - Campo de búsqueda encontrado.
+2024-07-03 10:43:42,151 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 10:43:42,217 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 10:43:42,265 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 10:43:50,308 - INFO - Otro campo encontrado.
+2024-07-03 10:43:50,365 - INFO - Se borró el contenido del campo.
+2024-07-03 10:43:50,465 - INFO - Hizo clic en el campo fecha.
+2024-07-03 10:43:50,728 - INFO - o campo encontrado.
+2024-07-03 10:43:50,796 - INFO - Se borró el contenido del campo.
+2024-07-03 10:43:50,920 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:43:50,955 - INFO - Escribió '06:00' en el campo de búsqueda.
+2024-07-03 10:43:50,974 - INFO - o campo encontrado.
+2024-07-03 10:43:51,029 - INFO - Se borró el contenido del campo.
+2024-07-03 10:43:51,117 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:43:51,166 - INFO - Escribió '12:00' en el campo de búsqueda.
+2024-07-03 10:43:51,497 - INFO - Escribió 'INTRUSION - BUR' en el campo de búsqueda.
+2024-07-03 10:43:57,730 - INFO - Hizo clic de prueba.
+2024-07-03 10:45:27,825 - INFO - ====== WebDriver manager ======
+2024-07-03 10:45:30,645 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:45:30,705 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:45:30,755 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:47:16,188 - INFO - ====== WebDriver manager ======
+2024-07-03 10:47:18,970 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:47:19,028 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-03 10:47:19,077 - INFO - Driver [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126\chromedriver-win32/chromedriver.exe] found in cache
+2024-07-03 10:47:23,134 - INFO - Registro completado.
+2024-07-03 10:47:23,807 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:47:31,765 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-03 10:47:32,346 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:47:42,401 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:47:42,450 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:47:47,680 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-03 10:47:48,334 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:47:58,457 - ERROR - Ocurrió un error: Message: 
+2024-07-03 10:47:58,510 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-03 10:48:03,742 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-03 10:48:04,707 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-03 10:48:04,734 - INFO - Campo de búsqueda encontrado.
+2024-07-03 10:48:04,927 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-03 10:48:05,010 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-03 10:48:05,057 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-03 10:48:13,092 - INFO - Otro campo encontrado.
+2024-07-03 10:48:13,141 - INFO - Se borró el contenido del campo.
+2024-07-03 10:48:13,237 - INFO - Hizo clic en el campo fecha.
+2024-07-03 10:48:13,475 - INFO - o campo encontrado.
+2024-07-03 10:48:13,530 - INFO - Se borró el contenido del campo.
+2024-07-03 10:48:13,680 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:48:13,712 - INFO - Escribió '06:00' en el campo de búsqueda.
+2024-07-03 10:48:13,730 - INFO - o campo encontrado.
+2024-07-03 10:48:13,782 - INFO - Se borró el contenido del campo.
+2024-07-03 10:48:13,871 - INFO - Hizo clic en el campo hora.
+2024-07-03 10:48:13,912 - INFO - Escribió '12:00' en el campo de búsqueda.
+2024-07-03 10:48:14,240 - INFO - Escribió 'INTRUSION - BUR' en el campo de búsqueda.
+2024-07-03 10:48:20,461 - INFO - Hizo clic de prueba.
+2024-07-04 08:05:03,385 - INFO - ====== WebDriver manager ======
+2024-07-04 08:05:08,540 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-04 08:05:08,626 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-04 08:05:08,676 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-04 08:05:08,817 - INFO - WebDriver version 126.0.6478.126 selected
+2024-07-04 08:05:08,821 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/126.0.6478.126/win32/chromedriver-win32.zip
+2024-07-04 08:05:08,822 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/126.0.6478.126/win32/chromedriver-win32.zip
+2024-07-04 08:05:08,933 - INFO - Driver downloading response is 200
+2024-07-04 08:05:09,660 - INFO - Get LATEST chromedriver version for google-chrome
+2024-07-04 08:05:09,736 - INFO - Driver has been saved in cache [C:\Users\codesarpa\.wdm\drivers\chromedriver\win64\126.0.6478.126]
+2024-07-04 08:05:13,622 - INFO - Registro completado.
+2024-07-04 08:05:16,039 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-04 08:05:23,724 - INFO - Max value: 0.9910239577293396, Location: (26, 82)
+2024-07-04 08:05:24,295 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-04 08:05:34,417 - ERROR - Ocurrió un error: Message: 
+2024-07-04 08:05:34,466 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-04 08:05:39,688 - INFO - Max value: 0.9992990493774414, Location: (37, 102)
+2024-07-04 08:05:40,322 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-04 08:05:50,388 - ERROR - Ocurrió un error: Message: 
+2024-07-04 08:05:50,483 - INFO - Hizo clic en el enlace de 'Reportes Web'.
+2024-07-04 08:05:55,685 - INFO - Max value: 0.9998094439506531, Location: (449, 64)
+2024-07-04 08:05:56,636 - INFO - Hizo doble clic en la imagen encontrada.
+2024-07-04 08:05:56,644 - INFO - Campo de búsqueda encontrado.
+2024-07-04 08:05:56,837 - INFO - Hizo clic en el campo de búsqueda.
+2024-07-04 08:05:56,902 - INFO - Escribió 'julio 2024' en el campo de búsqueda.
+2024-07-04 08:05:56,946 - INFO - Presionó Enter en el campo de búsqueda.
+2024-07-04 08:06:04,981 - INFO - Otro campo encontrado.
+2024-07-04 08:06:05,032 - INFO - Se borró el contenido del campo.
+2024-07-04 08:06:05,132 - INFO - Hizo clic en el campo fecha.
+2024-07-04 08:06:05,360 - INFO - o campo encontrado.
+2024-07-04 08:06:05,454 - INFO - Se borró el contenido del campo.
+2024-07-04 08:06:05,549 - INFO - Hizo clic en el campo hora.
+2024-07-04 08:06:05,585 - INFO - Escribió '06:00' en el campo de búsqueda.
+2024-07-04 08:06:05,604 - INFO - o campo encontrado.
+2024-07-04 08:06:05,657 - INFO - Se borró el contenido del campo.
+2024-07-04 08:06:05,748 - INFO - Hizo clic en el campo hora.
+2024-07-04 08:06:05,789 - INFO - Escribió '12:00' en el campo de búsqueda.
+2024-07-04 08:06:06,129 - INFO - Escribió 'INTRUSION - BUR' en el campo de búsqueda.
+2024-07-04 08:06:12,372 - INFO - Hizo clic de prueba.
+2024-07-04 08:06:50,883 - INFO - Hizo clic en el botón de descarga (intento 1).
+2024-07-04 08:06:55,126 - INFO - Hizo clic en la barra de notificación de descarga.
+2024-07-04 08:07:00,919 - INFO - Mensaje enviado a Telegram.
+2024-07-04 08:07:03,404 - INFO - Fecha de ayer: 2024-07-03
+2024-07-04 08:07:03,404 - INFO - Ejecutando SQL: 
+                INSERT INTO seg_control_novedades (nombre_novedad,tipo_novedad,tipo_sensor,puerto_nov,fecha_proceso,fecha_recepcion,codigo_abonado,estado_gestion,fecha_novedad)
+                VALUES ('INTRUSION','1','2','RECEPTORA VIRTUAL IPRS7','7/4/2024 5:58:14 AM','7/4/2024 5:56:06 AM','1628','1','01.06-2024');
+                
+2024-07-04 08:07:04,199 - INFO - Mensaje enviado a Telegram.
